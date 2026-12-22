@@ -1,7 +1,7 @@
 terraform {
   required_version = ">= 0.12"
   backend "s3" {
-    bucket = "myapp-tf-s3-bucket"
+    bucket = "myapp-tf-s3-bucket-942549481098-eu-central-1-an"
     key = "myapp/state.tfstate"
     region = "eu-central-1"
   }
