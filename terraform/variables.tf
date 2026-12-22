@@ -1,24 +1,24 @@
 variable vpc_cidr_block {
-  default = "10.0.0.0/16"
+    default = "10.0.0.0/16"
 }
 variable subnet_cidr_block {
-  default = "10.0.10.0/24"
+    default = "10.0.0.0/24"
 }
 variable avail_zone {
-  default = "eu-central-1a"
+    default = "eu-central-1a"
 }
 variable env_prefix {
-  default = "dev"
+    default = "dev"
 }
 variable my_ip {
-  default = "85.246.32.98/32"
+    default = "88.162.221.200/32"
 }
 variable jenkins_ip {
-  default = "165.232.114.245/32"
+    default = "164.92.175.235/32"
 }
 variable instance_type {
-  default = "t2.micro"
+    default = "t3.micro"
 }
 variable region {
-  default = "eu-central-1"
+    default = "eu-central-1"
 }
